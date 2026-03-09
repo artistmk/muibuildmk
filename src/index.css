@@ -1,0 +1,9 @@
+body {
+    background-color: rgba(228, 219, 207, 0.773);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
