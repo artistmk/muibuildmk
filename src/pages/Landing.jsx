@@ -2,7 +2,7 @@ import React from "react";
 import { Box, Typography, Button, Grid, Container } from "@mui/material";
 import { useNavigate } from "react-router-dom";
 import landingImage from '../assets/landing2.jpg'
-import Footer from "../Components/Footer";
+// import Footer from "../Components/Footer";
 
 const Landing = () => {
 
@@ -10,7 +10,9 @@ const Landing = () => {
 
   return (
     <>
-    <Container maxWidth="lg">
+    <Container maxWidth="lg"
+    sx={{ mt: { xs: 4, md: 6 } }}>
+        
       <Grid
         container
         spacing={4}
@@ -150,7 +152,7 @@ const Landing = () => {
 </Box>
     </Container>
 
-    <Footer/>
+    {/* <Footer/> */}
           </>
   );
 };
